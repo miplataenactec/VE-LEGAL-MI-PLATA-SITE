@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descarga Mi Plata</title>
+<meta name="description" content="Descarga Mi Plata: tasas BCV, Binance y peso colombiano, calculadora y lista de mercado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500&family=Public+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="../shared.css">
+<script>
+  // The QR shared from the app lands here. Android goes straight to Play;
+  // everyone else reads the page. Without JavaScript the links below work.
+  (function () {
+    var playUrl = "https://play.google.com/store/apps/details?id=com.enact.miplata";
+    var agent = navigator.userAgent || "";
+    if (/android/i.test(agent)) {
+      window.location.replace(playUrl);
+    }
+  })();
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <p class="eyebrow">Mi Plata</p>
+  <h1>Descarga Mi Plata</h1>
+</header>
+
+<p class="thesis">Las tasas del día —BCV, Binance y el peso colombiano— con su hora, una calculadora y tu lista de mercado.</p>
+
+<p><a href="https://play.google.com/store/apps/details?id=com.enact.miplata">Descárgala en Google Play</a></p>
+
+<p id="iphone">Pronto en iPhone. Mientras tanto, puedes usarla en cualquier teléfono Android.</p>
+
+</div>
+</body>
+</html>

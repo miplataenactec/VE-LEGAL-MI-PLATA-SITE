@@ -11,6 +11,7 @@ todo lo que se lea aquí es público y debe hablar en nombre de la empresa.
 |---|---|
 | `/` | Política de privacidad (español) |
 | `/en/` | Privacy policy (English) |
+| `/app/` | Enlace de descarga del QR de la app: Android va a Play; iPhone ve "Pronto en iPhone" |
 
 ## Por qué este repositorio existe aparte
 
